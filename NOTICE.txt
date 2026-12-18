@@ -1,0 +1,13 @@
+Recall for Windows
+Unofficial Windows port of Recall by tropical-algae
+https://github.com/tropical-algae/Recall
+Original macOS release: https://github.com/tropical-algae/Recall/tree/v1.0.0
+Source commit: 4779e501922a0914c0a79d4f54049fd87c07688a577fb4179b7a3ea0a8781cc9
+
+Windows port maintained by niudalilili
+https://github.com/niudalilili/Recall-Windows
+
+The application was rewritten in C# and WPF for Windows. The command logic,
+interface, motion and visual design are adapted from the Swift originals.
+The Windows PNG and ICO assets are cropped and converted from Recall.icns.
+Distributed under the Apache License, Version 2.0. See LICENSE.

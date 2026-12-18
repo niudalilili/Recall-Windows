@@ -1,0 +1,8 @@
+upstream/
+artifacts/
+dist/
+Recall-Windows-*.zip
+.vs/
+bin/
+obj/
+*.user
